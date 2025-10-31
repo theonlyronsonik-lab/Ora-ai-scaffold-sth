@@ -1,0 +1,1 @@
+export default function Page(){ return (<main style={{paddingTop:120}}><div className='container'><h1>Ora AI (Next Scaffold)</h1><p>Minimal scaffold — build pages and API routes here.</p></div></main>) }
